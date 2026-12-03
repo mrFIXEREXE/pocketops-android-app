@@ -1,0 +1,6 @@
+{
+  "name": "PocketOps",
+  "description": "Personal operations hub for projects, tasks, scheduling, analytics, and local backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

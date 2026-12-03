@@ -1,0 +1,176 @@
+<resources>
+    <string name="app_name">PocketOps</string>
+    <string name="app_tagline">مشاريعك. مهامك. تحت سيطرتك.</string>
+    <string name="brand_company">ADEM TECH</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_projects">المشاريع</string>
+    <string name="nav_tasks">المهام</string>
+    <string name="nav_calendar">التقويم</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_statistics">الإحصائيات</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">صباح الخير</string>
+    <string name="greeting_afternoon">مساء الخير</string>
+    <string name="greeting_evening">مساء النور</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_overview_title">ملخص اليوم</string>
+    <string name="dashboard_active_projects">المشاريع النشطة</string>
+    <string name="dashboard_total_tasks">إجمالي المهام</string>
+    <string name="dashboard_completed">المكتملة</string>
+    <string name="dashboard_pending">المتبقية</string>
+    <string name="dashboard_productivity">الإنتاجية</string>
+    <string name="dashboard_view_analytics">عرض الإحصائيات</string>
+    <string name="dashboard_my_projects">مشاريعي</string>
+    <string name="dashboard_upcoming_tasks">المهام القادمة</string>
+    <string name="dashboard_see_all">عرض الكل</string>
+    <string name="dashboard_empty_projects_title">ابدأ مشروعك الأول</string>
+    <string name="dashboard_empty_projects_desc">نظّم أهدافك ومواعيدك النهائية ومهامك في مساحة عمل هادئة.</string>
+    <string name="dashboard_empty_tasks_title">جدولك فارغ اليوم</string>
+    <string name="dashboard_empty_tasks_desc">اضغط على + لإضافة مهمة جديدة أو اختر من القوالب الجاهزة.</string>
+    <string name="quick_add">إضافة سريعة</string>
+
+    <!-- Projects -->
+    <string name="projects_title">المشاريع</string>
+    <string name="projects_add">مشروع جديد</string>
+    <string name="projects_edit">تعديل المشروع</string>
+    <string name="projects_empty_title">لا توجد مشاريع بعد</string>
+    <string name="projects_empty_desc">أنشئ مشروعاً لتجميع المهام المترابطة ومتابعة المواعيد ونسبة الإنجاز.</string>
+    <string name="project_name">اسم المشروع</string>
+    <string name="project_name_required">اسم المشروع مطلوب</string>
+    <string name="project_description">وصف مختصر</string>
+    <string name="project_color">لون المشروع</string>
+    <string name="project_icon">أيقونة المشروع</string>
+    <string name="project_start_date">تاريخ البدء</string>
+    <string name="project_deadline">الموعد النهائي (اختياري)</string>
+    <string name="project_no_deadline">بدون موعد نهائي</string>
+    <string name="project_status">حالة المشروع</string>
+    <string name="project_create_cta">إنشاء المشروع</string>
+    <string name="project_save_cta">حفظ التعديلات</string>
+    <string name="project_details_title">تفاصيل المشروع</string>
+    <string name="project_tasks_count">%1$d مهام</string>
+    <string name="project_overdue_tasks">المتأخرة</string>
+    <string name="project_archive">أرشفة</string>
+    <string name="project_unarchive">استعادة</string>
+    <string name="project_delete">حذف المشروع</string>
+    <string name="project_delete_confirm_title">حذف المشروع؟</string>
+    <string name="project_delete_confirm_body">سيتم حذف هذا المشروع نهائياً، وستبقى مهامه في قائمة المهام بدون مشروع مرتبط.</string>
+    <string name="status_all">الكل</string>
+    <string name="status_active">نشط</string>
+    <string name="status_on_hold">معلّق</string>
+    <string name="status_completed">مكتمل</string>
+    <string name="status_archived">مؤرشف</string>
+
+    <!-- Tasks -->
+    <string name="tasks_title">المهام</string>
+    <string name="tasks_add">مهمة جديدة</string>
+    <string name="tasks_edit">تعديل المهمة</string>
+    <string name="tasks_search_hint">ابحث في المهام أو الملاحظات...</string>
+    <string name="tasks_empty_title">لا توجد مهام</string>
+    <string name="tasks_empty_desc">أضف مهمة جديدة أو عدّل خيارات التصفية لعرض المهام.</string>
+    <string name="task_title">عنوان المهمة</string>
+    <string name="task_title_required">عنوان المهمة إجباري</string>
+    <string name="task_description">الوصف (اختياري)</string>
+    <string name="task_project">المشروع (اختياري)</string>
+    <string name="task_no_project">بدون مشروع</string>
+    <string name="task_priority">الأولوية</string>
+    <string name="priority_all">كل الأولويات</string>
+    <string name="priority_low">منخفضة</string>
+    <string name="priority_medium">متوسطة</string>
+    <string name="priority_high">عالية</string>
+    <string name="task_due_date">تاريخ الاستحقاق (اختياري)</string>
+    <string name="task_due_time">وقت الاستحقاق</string>
+    <string name="task_reminder">إشعار تذكير</string>
+    <string name="task_recurrence">التكرار</string>
+    <string name="recurrence_none">بدون تكرار</string>
+    <string name="recurrence_daily">يومياً</string>
+    <string name="recurrence_weekly">أسبوعياً</string>
+    <string name="recurrence_monthly">شهرياً</string>
+    <string name="task_templates">قوالب جاهزة</string>
+    <string name="task_create_cta">إضافة المهمة</string>
+    <string name="task_save_cta">حفظ المهمة</string>
+    <string name="task_delete_confirm_title">حذف المهمة؟</string>
+    <string name="task_delete_confirm_body">هل أنت متأكد من حذف هذه المهمة ومهامها الفرعية نهائياً؟</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_today">اليوم</string>
+    <string name="filter_overdue">المتأخرة</string>
+    <string name="filter_unassigned">بدون مشروع</string>
+    <string name="filter_completed">المكتملة</string>
+    <string name="sort_due_date">ترتيب: الموعد</string>
+    <string name="sort_priority">ترتيب: الأولوية</string>
+    <string name="sort_created">ترتيب: الأحدث</string>
+    <string name="subtasks_title">المهام الفرعية</string>
+    <string name="subtask_add_hint">أضف مهمة فرعية...</string>
+    <string name="notes_title">ملاحظات المهمة</string>
+    <string name="note_add_hint">أضف ملاحظة...</string>
+
+    <!-- Calendar -->
+    <string name="calendar_title">التقويم</string>
+    <string name="calendar_month">شهري</string>
+    <string name="calendar_week">أسبوعي</string>
+    <string name="calendar_day">يومي</string>
+    <string name="calendar_today">اليوم</string>
+    <string name="calendar_add_for_date">إضافة مهمة لهذا التاريخ</string>
+    <string name="calendar_no_tasks_day">لا توجد مهام مجدولة في هذا اليوم.</string>
+
+    <!-- Statistics -->
+    <string name="statistics_title">الإحصائيات</string>
+    <string name="stats_completed_tasks">المهام المكتملة</string>
+    <string name="stats_overdue_tasks">المهام المتأخرة</string>
+    <string name="stats_completion_rate">معدل الإنجاز</string>
+    <string name="stats_completed_projects">المشاريع المكتملة</string>
+    <string name="stats_weekly_productivity">الإنتاجية الأسبوعية</string>
+    <string name="stats_monthly_productivity">الإنتاجية الشهرية</string>
+    <string name="stats_priority_distribution">توزيع المهام حسب الأولوية</string>
+    <string name="stats_empty_title">لا توجد بيانات إحصائية بعد</string>
+    <string name="stats_empty_desc">أضف مهاماً وأنجزها لعرض تحليلات حقيقية لنشاطك.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_profile">الملف الشخصي المحلي</string>
+    <string name="settings_display_name">الاسم</string>
+    <string name="settings_preferences">التفضيلات</string>
+    <string name="settings_language">اللغة</string>
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_system">النظام</string>
+    <string name="settings_notifications">إشعارات المهام</string>
+    <string name="settings_notifications_desc">تفعيل التذكيرات المحلية للمهام المجدولة</string>
+    <string name="settings_permission_denied_title">تم رفض إذن الإشعارات</string>
+    <string name="settings_permission_denied_desc">تتطلب تذكيرات المهام إذن الإشعارات. يمكنك تفعيله من إعدادات النظام.</string>
+    <string name="settings_open_system_settings">فتح الإعدادات</string>
+    <string name="settings_week_start">بداية الأسبوع</string>
+    <string name="day_saturday">السبت</string>
+    <string name="day_sunday">الأحد</string>
+    <string name="day_monday">الإثنين</string>
+    <string name="settings_data">البيانات والنسخ الاحتياطي</string>
+    <string name="settings_backup_json">نسخ احتياطي (JSON)</string>
+    <string name="settings_restore_json">استعادة البيانات</string>
+    <string name="settings_export_json">تصدير المهام والمشاريع</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="settings_version">الإصدار 1.0.0</string>
+    <string name="backup_success">تم حفظ النسخة الاحتياطية بنجاح</string>
+    <string name="restore_success">تمت استعادة البيانات بنجاح</string>
+    <string name="backup_failure_title">فشل النسخ الاحتياطي</string>
+    <string name="backup_failure_invalid">الملف المختار ليس نسخة احتياطية صالحة لتطبيق PocketOps.</string>
+
+    <!-- Common Actions & Feedback -->
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_undo">تراجع</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_clear">مسح</string>
+    <string name="action_back">رجوع</string>
+    <string name="snackbar_task_deleted">تم حذف المهمة</string>
+    <string name="snackbar_project_deleted">تم حذف المشروع</string>
+    <string name="snackbar_saved">تم الحفظ بنجاح</string>
+    <string name="snackbar_completed">تم إكمال المهمة</string>
+</resources>
